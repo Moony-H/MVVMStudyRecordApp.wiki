@@ -203,7 +203,6 @@ class NavigationViewModel:ViewModel() {
 
     override fun onCleared() {
         super.onCleared()
-        Log.d("on","cleared")
     }
 
 }
