@@ -15,7 +15,7 @@
 
 <br/>
 
-* [2. BottomNavigationView와 Fragment 관리](https://github.com/Moony-H/MVVMStudyRecordApp/wiki/BottomNavigationView%EC%99%80-Fragment)
+* [2. BottomNavigationView와 Fragment 관리](https://github.com/Moony-H/MVVMStudyRecordApp/wiki/2.-BottomNavigationView%EC%99%80-Fragment-%EA%B4%80%EB%A6%AC)
 
 <br/>
 
