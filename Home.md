@@ -19,7 +19,7 @@
 
 <br/>
 
-* [3. DataBinding 사용](https://github.com/Moony-H/MVVMStudyRecordApp/wiki/DataBinding)
+* [3. DataBinding 사용](https://github.com/Moony-H/MVVMStudyRecordApp/wiki/3.-DataBinding)
 
 <br/>
 
