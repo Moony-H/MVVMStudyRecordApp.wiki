@@ -26,7 +26,7 @@
 * [4. Coroutine](https://github.com/Moony-H/MVVMStudyRecordApp/wiki/4.-Coroutine)
 <br/>
 
-* [5. Dagger-Hilt](https://github.com/Moony-H/MVVMStudyRecordApp/wiki/Dagger-Hilt)
+* [5. Dagger-Hilt](https://github.com/Moony-H/MVVMStudyRecordApp/wiki/5.-Dagger-Hilt)
 
 
 
